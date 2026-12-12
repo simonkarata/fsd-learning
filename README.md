@@ -7,3 +7,8 @@ First repository for class content is presented as follows:
    and comprehension.
  - This was written in a [WYSIWG](https://en.wikipedia.org/wiki/WYSIWYG) editor first.
  - Further editing was done on **Visual studio code** and git configured so as to push the code to github.
+
+## Lesson 2 
+-HTML 
+-CSS
+-Javascript 
